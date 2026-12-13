@@ -1,0 +1,8 @@
+# working notes
+
+- corpus: /vol/home/tok/{train,val}.txt (150 MB / 4 MB) from fineweb-edu sample/100BT shard 0.
+  deleting shard.parquet (2.1 GB) once nothing needs another shard.
+- tokenizers: bpe16k.json, bpe50k.json (trained on 8 MB of the same corpus).
+- encoded: train_bpe16k.npy 32.7M tokens, train_bpe50k.npy 28.1M tokens.
+- ctok arm tokenising in the background (38 blocks of 4M chars, 2 workers).
+- next: train.py on Modal (L4), three runs, log val bpb every N steps.
