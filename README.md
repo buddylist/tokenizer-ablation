@@ -35,7 +35,7 @@ normalised by bytes seen rather than by steps.
    |---|---|
    | `bpe16k` | 4.60 |
    | `bpe50k` | 5.36 |
-   | `ctok` | ~3.0 |
+   | `ctok` | 3.02 (49.8M tokens over the same 150 MB) |
 
    So at a fixed step count the ctok arm reads ~1.5x less *text*. Two comparisons are therefore
    needed, not one: **equal steps** (equal compute, the fair "what does the tokenizer buy you" test)
